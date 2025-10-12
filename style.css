@@ -1,0 +1,64 @@
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+.Altindhold {
+    width: 100%;
+    max-width: 900px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+nav img {
+    height: auto;
+    max-width: 50px;
+
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    border-width: 30px;
+}
+nav ul li:first-child {
+    margin-right: auto;
+    max-width: 1000px;
+    height: auto;
+}
+
+.søgefelt {
+    width: 100%;
+}
+
+.søgefelt form {
+    display: flex;
+    width: 100%;
+}
+
+.søgefelt input[type="search"] {
+    flex: 1;
+    font-size: 20px;
+    height: 100px;
+    box-sizing: border-box;
+    padding: 0 10px;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+}
+.søgefelt button {
+    height: 100px;
+    padding: 0 20px;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.Listeafkøbskategorier img {
+    height: auto;
+    max-width: 50px;
+    
+
+
+}
